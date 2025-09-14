@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mon Site Web</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Bienvenue sur mon site web</h1>
+        <nav>
+            <ul>
+                <li><a href="#apropos">À propos</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="apropos">
+            <h2>À propos de moi</h2>
+            <p>Je suis étudiant(e) en développement web et j'apprends à créer des sites accessibles et modernes.</p>
+            <img src="monprofile.jpg" alt="Photo de moi" width="200">
+        </section>
+
+        <section id="services">
+            <h2>Mes Services</h2>
+            <ul>
+                <li>Création de sites web simples</li>
+                <li>Stylisation avec CSS3</li>
+                <li>Sites accessibles et responsives</li>
+            </ul>
+        </section>
+
+        <section id="contact">
+            <h2>Contactez-moi</h2>
+            <form>
+                <label for="name">Nom :</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Email :</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="message">Message :</label>
+                <textarea id="message" name="message" rows="4" required></textarea>
+
+                <button type="submit">Envoyer</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p> Mon Site Web</p>
+    </footer>
+
+</body>
+</html>
